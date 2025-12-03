@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Risks in Global Coastal Cities - Popular Science</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        // Tailwind 配置
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: {
+                            light: '#e0f2fe',
+                            DEFAULT: '#0ea5e9',
+                            dark: '#0284c7',
+                            deepest: '#0369a1'
+                        },
+                        eco: {
+                            light: '#dcfce7',
+                            DEFAULT: '#22c55e',
+                            dark: '#16a34a',
+                            deepest: '#15803d'
+                        },
+                        neutral: {
+                            50: '#f9fafb',
+                            100: '#f3f4f6',
+                            800: '#1f2937',
+                            900: '#111827'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-in-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);
+            }
+            .bg-gradient-coastal {
+                background: linear-gradient(135deg, #e0f2fe 0%, #dcfce7 100%);
+            }
+        }
+    </style>
+    <!-- 引入Google字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-neutral-50 text-neutral-800 font-sans">
+    <!-- 顶部导航栏 -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-water text-ocean text-2xl"></i>
+                <span class="font-heading font-bold text-xl text-ocean-deepest">Coastal Climate Guide</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#threats" class="text-neutral-800 hover:text-ocean transition-colors">Core Threats</a>
+                <a href="#impacts" class="text-neutral-800 hover:text-ocean transition-colors">Life Impacts</a>
+                <a href="#actions" class="text-neutral-800 hover:text-eco transition-colors">Actions</a>
+            </div>
+            <button class="md:hidden text-neutral-800">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <header class="bg-gradient-coastal py-16 md:py-24 relative overflow-hidden">
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl mx-auto text-center animate-fade-in">
+                <h1 class="font-heading font-extrabold text-[clamp(2rem,5vw,3.5rem)] text-ocean-deepest mb-6 leading-tight text-shadow">
+                    Climate Risks in Global Coastal Cities
+                </h1>
+                <p class="text-lg md:text-xl text-neutral-800 mb-8 leading-relaxed">
+                    Understanding the challenges facing 27.5% of the world's population and how we can take action
+                </p>
+                <div class="inline-flex items-center bg-white rounded-full px-6 py-3 shadow-md">
+                    <i class="fa fa-lightbulb-o text-eco mr-2"></i>
+                    <span class="font-medium">Inspired by the color-changing water cup design</span>
+                </div>
+            </div>
+        </div>
+        <!-- 背景装饰元素 -->
+        <div class="absolute top-1/4 right-10 w-64 h-64 bg-ocean/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-1/4 left-10 w-80 h-80 bg-eco/10 rounded-full blur-3xl"></div>
+    </header>
+
+    <!-- 引言部分 -->
+    <section class="py-12 md:py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto animate-slide-up">
+                <p class="text-lg leading-relaxed mb-6">
+                    When you use this color-changing water cup, behind its design ingenuity lies a focus on the climate crisis facing global coastal cities. Coastal cities are home to 27.5% of the world's population (according to 2024 data from Scientific Reports), yet they are confronting increasingly severe climate challenges. Below is a focus on core risks, associated impacts, and response methods to help you gain a clear understanding and take action.
+                </p>
+                <div class="flex items-center justify-center my-8">
+                    <div class="h-px bg-ocean/30 flex-grow"></div>
+                    <i class="fa fa-wave-square text-ocean mx-4 text-2xl"></i>
+                    <div class="h-px bg-ocean/30 flex-grow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心威胁部分 -->
+    <section id="threats" class="py-16 bg-neutral-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12 animate-slide-up">
+                    <h2 class="font-heading font-bold text-[clamp(1.8rem,4vw,2.5rem)] text-ocean-deepest mb-4">Three Core Climate Threats</h2>
+                    <p class="text-lg text-neutral-800">The impact of climate change on coastal cities has shifted from a "potential risk" to a "real challenge"</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- 海平面上升 -->
+                    <div class="bg-white rounded-xl shadow-md p-6 card-hover animate-slide-up" style="animation-delay: 0.1s">
+                        <div class="w-14 h-14 bg-ocean-light rounded-full flex items-center justify-center mb-6">
+                            <i class="fa fa-arrow-up text-ocean text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading font-semibold text-xl text-ocean-deepest mb-3">Sea-Level Rise</h3>
+                        <p class="text-neutral-800 mb-4">A long-term crisis with accelerating accumulation</p>
+                        <ul class="space-y-2 text-sm text-neutral-700">
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>4.5mm/year rise rate (IPCC 2023)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>1.8cm cumulative rise (2020-2024)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>Doubled tidal flooding frequency</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>Threatens 1.2B residents' water safety</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 风暴潮 -->
+                    <div class="bg-white rounded-xl shadow-md p-6 card-hover animate-slide-up" style="animation-delay: 0.2s">
+                        <div class="w-14 h-14 bg-ocean-light rounded-full flex items-center justify-center mb-6">
+                            <i class="fa fa-bolt text-ocean text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading font-semibold text-xl text-ocean-deepest mb-3">Storm Surges</h3>
+                        <p class="text-neutral-800 mb-4">An extremely sudden and severe impact</p>
+                        <ul class="space-y-2 text-sm text-neutral-700">
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>$12B+ annual economic losses (WMO 2024)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>Deadliest climate hazard for coastal cities</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>Cyclone Freddy (2023): 3,000+ houses destroyed</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>120,000 displaced in Mozambique</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 生态系统退化 -->
+                    <div class="bg-white rounded-xl shadow-md p-6 card-hover animate-slide-up" style="animation-delay: 0.3s">
+                        <div class="w-14 h-14 bg-ocean-light rounded-full flex items-center justify-center mb-6">
+                            <i class="fa fa-leaf text-eco text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading font-semibold text-xl text-ocean-deepest mb-3">Ecosystem Degradation</h3>
+                        <p class="text-neutral-800 mb-4">Continuous weakening of natural barriers</p>
+                        <ul class="space-y-2 text-sm text-neutral-700">
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>75% of coral reefs threatened (UNEP 2024)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>29% of coral reefs permanently lost</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>6.2% mangrove coverage reduction (3 years)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check-circle text-eco mt-1 mr-2"></i>
+                                <span>40% reduction in wave erosion resistance</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 生活影响部分 -->
+    <section id="impacts" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12 animate-slide-up">
+                    <h2 class="font-heading font-bold text-[clamp(1.8rem,4vw,2.5rem)] text-ocean-deepest mb-4">Climate Risks & Daily Life</h2>
+                    <p class="text-lg text-neutral-800">The climate crisis creates a chain reaction through global supply chains</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-10">
+                    <!-- 渔业影响 -->
+                    <div class="flex flex-col md:flex-row items-start gap-6 animate-slide-up" style="animation-delay: 0.1s">
+                        <div class="w-20 h-20 bg-eco-light rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fa fa-fish text-eco text-3xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-semibold text-xl text-eco-deepest mb-3">Fishery Resources Impact</h3>
+                            <p class="text-neutral-800 leading-relaxed">
+                                60% of the world's fishery resources come from coastal waters. Reduced fishery yields due to sea-level rise have driven the average global seafood price up by <span class="font-semibold text-eco-deepest">18%</span> in 2024 compared to 2022.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 贸易影响 -->
+                    <div class="flex flex-col md:flex-row items-start gap-6 animate-slide-up" style="animation-delay: 0.2s">
+                        <div class="w-20 h-20 bg-eco-light rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fa fa-ship text-eco text-3xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-semibold text-xl text-eco-deepest mb-3">Global Trade Disruptions</h3>
+                            <p class="text-neutral-800 leading-relaxed">
+                                80% of global international trade relies on coastal ports. Storm surge-induced port closures disrupted the electronic component supply chain in 2023, leading to a <span class="font-semibold text-eco-deepest">10%</span> price increase for some mobile phone models.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 数据可视化卡片 -->
+                <div class="mt-16 bg-neutral-100 rounded-xl p-8 animate-slide-up" style="animation-delay: 0.3s">
+                    <h3 class="font-heading font-semibold text-xl text-ocean-deepest mb-6 text-center">Key Impact Statistics</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <div class="text-3xl md:text-4xl font-bold text-ocean mb-2">27.5%</div>
+                            <div class="text-sm text-neutral-700">World population in coastal cities</div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <div class="text-3xl md:text-4xl font-bold text-ocean mb-2">60%</div>
+                            <div class="text-sm text-neutral-700">Fishery resources from coastal waters</div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <div class="text-3xl md:text-4xl font-bold text-eco mb-2">80%</div>
+                            <div class="text-sm text-neutral-700">Global trade via coastal ports</div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <div class="text-3xl md:text-4xl font-bold text-eco mb-2">1.2B</div>
+                            <div class="text-sm text-neutral-700">Coastal residents facing water risks</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行动措施部分 -->
+    <section id="actions" class="py-16 bg-eco-light/30">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12 animate-slide-up">
+                    <h2 class="font-heading font-bold text-[clamp(1.8rem,4vw,2.5rem)] text-eco-deepest mb-4">Small Actions, Big Impact</h2>
+                    <p class="text-lg text-neutral-800">Building climate resilience through daily choices</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- 预警措施 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover animate-slide-up" style="animation-delay: 0.1s">
+                        <div class="h-2 bg-ocean"></div>
+                        <div class="p-6">
+                            <div class="w-14 h-14 bg-ocean-light rounded-full flex items-center justify-center mb-6">
+                                <i class="fa fa-bell text-ocean text-2xl"></i>
+                            </div>
+                            <h3 class="font-heading font-semibold text-xl text-ocean-deepest mb-3">Access Early Warnings</h3>
+                            <p class="text-neutral-800 leading-relaxed mb-4">
+                                Subscribe to real-time alerts for storm surges and abnormal sea levels through local emergency management websites or the "Global Disaster Alert Platform" to prepare 48 hours in advance.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 应急准备 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover animate-slide-up" style="animation-delay: 0.2s">
+                        <div class="h-2 bg-eco"></div>
+                        <div class="p-6">
+                            <div class="w-14 h-14 bg-eco-light rounded-full flex items-center justify-center mb-6">
+                                <i class="fa fa-first-aid text-eco text-2xl"></i>
+                            </div>
+                            <h3 class="font-heading font-semibold text-xl text-eco-deepest mb-3">Emergency Kit Preparation</h3>
+                            <p class="text-neutral-800 leading-relaxed mb-4">
+                                Stock up on 3 days' worth of drinking water, non-perishable food, flashlights, and common medications. Clarify community evacuation routes to reduce injury risks during disasters.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 绿色生活 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover animate-slide-up" style="animation-delay: 0.3s">
+                        <div class="h-2 bg-ocean-deepest"></div>
+                        <div class="p-6">
+                            <div class="w-14 h-14 bg-ocean-light rounded-full flex items-center justify-center mb-6">
+                                <i class="fa fa-leaf text-eco text-2xl"></i>
+                            </div>
+                            <h3 class="font-heading font-semibold text-xl text-ocean-deepest mb-3">Practice Green Living</h3>
+                            <p class="text-neutral-800 leading-relaxed mb-4">
+                                Prioritize public transportation, reject single-use plastics, and participate in mangrove planting. Each mature mangrove tree can reduce wave impact by 50%.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 呼吁行动 -->
+                <div class="mt-16 bg-gradient-to-r from-ocean to-eco rounded-xl p-8 text-white text-center animate-slide-up" style="animation-delay: 0.4s">
+                    <h3 class="font-heading font-bold text-2xl mb-4">Join the Movement</h3>
+                    <p class="text-lg mb-6 max-w-2xl mx-auto">
+                        Addressing climate change is never the responsibility of a single group. Every environmentally friendly choice you make helps build a strong "safety barrier" for coastal cities.
+                    </p>
+                    <button class="bg-white text-ocean-deepest font-semibold py-3 px-8 rounded-full shadow-md hover:shadow-lg transition-shadow">
+                        <i class="fa fa-hand-peace-o mr-2"></i>Take Action Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-neutral-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                    <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                        <i class="fa fa-water text-ocean text-2xl"></i>
+                        <span class="font-heading font-bold text-xl">Coastal Climate Guide</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-ocean transition-colors">
+                            <i class="fa fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-ocean transition-colors">
+                            <i class="fa fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-ocean transition-colors">
+                            <i class="fa fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-ocean transition-colors">
+                            <i class="fa fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="border-t border-neutral-800 pt-8 text-center text-neutral-400 text-sm">
+                    <p>© 2024 Coastal Climate Guide. All rights reserved.</p>
+                    <p class="mt-2">Data sources: IPCC 2023 Supplementary Report, WMO 2024, UNEP 2024, Scientific Reports 2024</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-ocean text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all duration-300">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // 回到顶部按钮
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // 滚动动画
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('.animate-slide-up');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementPosition < windowHeight - 100) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        };
+
+        // 初始设置
+        document.querySelectorAll('.animate-slide-up').forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(20px)';
+            element.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        });
+
+        // 页面加载和滚动时触发动画
+        window.addEventListener('load', animateOnScroll);
+        window.addEventListener('scroll', animateOnScroll);
+    </script>
+</body>
+</html>
